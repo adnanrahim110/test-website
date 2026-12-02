@@ -34,11 +34,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           async
           data-company-widget
-          src="https://livechat.artaatechnologies.com/v1/widget/assets/c06-b5e15e1ca7edf9c27d9d6ef1/loader-73398429ea93ef6c.js"
+          src="https://livechat.artaatechnologies.com/v1/widget/assets/c06-4a574f0c6b5ea58a7d646e40/loader-abe8f538373255d8.js"
           data-widget-key="w_EClLkqn0OKw7_9OwPAsTA9-cvH10b-U8tZptow5xtU0"
           data-installation-key="i_1SXKkYVcOQNM88bKQJn6LitMDGRNxNNpPNALpJaKJHw"
           data-mode="UNIVERSAL"
           data-api-origin="https://livechat.artaatechnologies.com"
+          data-live-traffic="true"
         ></script>
       </body>
     </html>
