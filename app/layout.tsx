@@ -34,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           async
           data-company-widget
-          src="https://livechat.artaatechnologies.com/v1/widget/assets/c06-05fc84f3e8ec6ce539e7844e/loader-00afd9ecdb4c60f0.js"
+          src="https://livechat.artaatechnologies.com/v1/widget/assets/c06-17e577868b82876103065b7b/loader-d8dfadb0f89175b7.js"
           data-widget-key="w_EClLkqn0OKw7_9OwPAsTA9-cvH10b-U8tZptow5xtU0"
           data-installation-key="i_1SXKkYVcOQNM88bKQJn6LitMDGRNxNNpPNALpJaKJHw"
           data-mode="UNIVERSAL"
